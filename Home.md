@@ -25,7 +25,8 @@
 |                       |                      |          |            | bx-v2.0.0         |
 |                       |                      |          |            | client-v2.0.0     |
 | libbitcoin-consensus  |                      |          |            |                   |
-|                       |                      | master   | 1.0.0      |                   |
+|                       |                      | master   | 1.1.0      |                   |
+|                       |                      |          | 1.0.0      |                   |
 | libbitcoin-client     |                      |          |            |                   |
 |                       |                      | master   | 2.1.0      |                   |
 |                       | release: bx          | version2 | 2.1.0      | v2.1.0            |
