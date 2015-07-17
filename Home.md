@@ -17,6 +17,10 @@
 |                       | release: server      | version2 | 2.1.0      | v2.1.0            |
 |                       | release: server      | version2 | 2.0.0      | v2.0.0            |
 | libbitcoin-build      |                      |          |            |                   |
+|                       |                      | master   | n/a        | bc-v2.9.0         |
+|                       |                      |          |            | blockchain-v2.1.0 |
+|                       |                      |          |            | node-v2.1.0       |
+|                       |                      |          |            | server-v2.1.0     |
 |                       |                      | master   | n/a        | bc-v2.8.0         |
 |                       |                      |          |            | client-v2.1.0     |
 |                       |                      |          |            | bx-v2.1.0         |
