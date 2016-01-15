@@ -38,8 +38,8 @@
 |                       |                      | version2 | 2.2.0      | v2.2.0            |
 |                       |                      | version2 | 2.1.0      | v2.1.0            |
 |                       |                      | version2 | 2.0.0      | v2.0.0            |
-|                       | release: sx          |          | 0.1.0      | v1.0              |
-|                       | release: sx          |          | 0.1.0      | v0.2              |
+|                       | (sx)                 |          | 0.1.0      | v1.0              |
+|                       | (sx)                 |          | 0.1.0      | v0.2              |
 | libbitcoin-node       |                      |          |            |                   |
 |                       |                      | master   | 3.0.0      |                   |
 |                       | release: server      | version2 | 2.3.0      | v2.3.0            |
