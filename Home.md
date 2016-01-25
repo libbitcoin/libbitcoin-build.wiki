@@ -2,6 +2,7 @@
 |-----------------------|----------------------|----------|------------|-------------------|
 | libbitcoin            |                      |          |            |                   |
 |                       |                      | master   | 3.0.0      |                   |
+|                       | release: bs          | version2 | 2.11.0     | v2.11.0           |
 |                       | release: bs          | version2 | 2.10.1     | v2.10.1           |
 |                       | release: bs          | version2 | 2.10.0     | v2.10.0           |
 |                       | release: bs          | version2 | 2.9.0      | v2.9.0            |
@@ -16,6 +17,7 @@
 |                       |                      |          |            | v1.0              |
 | libbitcoin-blockchain |                      |          |            |                   |
 |                       |                      | master   | 3.0.0      |                   |
+|                       | release: bs          | version2 | 2.4.0      | v2.4.0            |
 |                       | release: bs          | version2 | 2.3.0      | v2.3.0            |
 |                       | release: bs          | version2 | 2.2.0      | v2.2.0            |
 |                       | release: bs          | version2 | 2.1.0      | v2.1.0            |
@@ -42,6 +44,7 @@
 |                       | (sx)                 |          | 0.1.0      | v0.2              |
 | libbitcoin-node       |                      |          |            |                   |
 |                       |                      | master   | 3.0.0      |                   |
+|                       | release: server      | version2 | 2.4.0      | v2.4.0            |
 |                       | release: server      | version2 | 2.3.0      | v2.3.0            |
 |                       | release: server      | version2 | 2.2.0      | v2.2.0            |
 |                       | release: server      | version2 | 2.1.0      | v2.1.0            |
@@ -50,6 +53,7 @@
 |                       |                      | master   | 2.0.0      |                   |
 | libbitcoin-server     |                      |          |            |                   |
 |                       |                      | master   | 3.0.0      |                   |
+|                       |                      | version2 | 2.4.0      | v2.4.0            |
 |                       |                      | version2 | 2.3.0      | v2.3.0            |
 |                       |                      | version2 | 2.2.0      | v2.2.0            |
 |                       |                      | version2 | 2.1.0      | v2.1.0            |
